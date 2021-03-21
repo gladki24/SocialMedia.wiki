@@ -9,3 +9,16 @@ Happy flow
 7. idź się napić kawy jak masz wolny internet albo dysk
 8. ng serve
 
+Exception flow
+==============
+a. npm nie działa
+
+zainstaluj node.js:
+https://nodejs.org/en/
+Domyślnie npm zainstaluje się razem z npm
+
+b. Jeżeli dalej nie działa ng
+
+npm install -g @angular/cli
+Przełącznik -g jest istotny
+
