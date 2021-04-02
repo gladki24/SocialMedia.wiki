@@ -11,4 +11,6 @@ Mamy trzy konta, widać je w LIQUI w initializacji tabelki ACCOUNT.
 Żeby dostać token trzeba strzelić do /authenticate, dostaniemy token i potem jego dokładamy do każdego requestu.
 Hasło do tokena jest w application.yaml jako jwt.secret
 
+Uruchamiamy jak normalnego spring-boota, java 11
+
 W razie pytań walić śmiało do Dawid D!
