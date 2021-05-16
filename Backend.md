@@ -14,3 +14,8 @@ Hasło do tokena jest w application.yaml jako jwt.secret
 Uruchamiamy jak normalnego spring-boota, java 11
 
 W razie pytań walić śmiało do Dawid D!
+
+*** Uwaga ***
+Jakby komuś się projekt nie uruchamiał to to może pomóc:
+https://stackoverflow.com/questions/65112406/intellij-idea-mapstruct-java-internal-error-in-the-mapping-processor-java-lang?fbclid=IwAR1vc0j5NzM1zJl5I9S3RXajMwFT7Nt6yzejbvWtDPH7FOET55BaHiSJJ0k
+~ Sew
